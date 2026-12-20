@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jutranji oder | Kontakt</title>
+    <meta name="description" content="Piši skupini Jutranji oder za informacije o predstavah in delavnicah v Celju.">
+    <meta property="og:title" content="Jutranji oder | Kontakt">
+    <meta property="og:description" content="Piši skupini Jutranji oder za informacije o predstavah in delavnicah v Celju.">
+    <link rel="stylesheet" href="slog.css">
+</head>
+<body>
+    <header>
+        <a class="znak" href="index.html">Jutranji oder</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="preference.html">Preference</a>
+            <a href="kontakt.html" class="trenutna" aria-current="page">Kontakt</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Kontakt</h1>
+        <form action="mailto:jutranjioder@gmail.com" method="post" enctype="text/plain">
+            <label for="ime">Ime</label>
+            <input id="ime" name="ime" type="text" required>
+
+            <label for="email">E-pošta</label>
+            <input id="email" name="email" type="email" required>
+
+            <label for="sporocilo">Sporočilo</label>
+            <textarea id="sporocilo" name="sporocilo" rows="4"></textarea>
+
+            <button class="gumb" type="submit">Pošli ↗</button>
+        </form>
+    </main>
+
+    <footer>
+        <span>Jutranji oder - Celje</span>
+        <span>Mark Bizjak</span>
+    </footer>
+</body>
+</html>
